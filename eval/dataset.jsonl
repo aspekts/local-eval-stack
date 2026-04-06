@@ -1,0 +1,57 @@
+[
+  {
+    "doc_id": "NC-KB-001",
+    "title": "Password Reset Policy",
+    "content": "All NovaCloud employees must reset their network passwords every 90 days. Passwords must be at least 14 characters long, contain at least one uppercase letter, one number, and one special character. If you are locked out of your account after 5 failed attempts, you must contact the IT Helpdesk via phone to verify your identity before the account can be unlocked. Do not share your password with anyone, including IT staff.",
+    "metadata": {
+      "category": "IT Security",
+      "author": "SecOps Team",
+      "last_updated": "2023-10-15",
+      "access_level": "Internal"
+    }
+  },
+  {
+    "doc_id": "NC-KB-002",
+    "title": "Remote Work Hardware Allowance",
+    "content": "NovaCloud provides a one-time stipend of $500 for all full-time remote employees to set up their home office. This stipend can be used for ergonomic chairs, standing desks, monitors, or keyboards. The stipend cannot be used for purchasing laptops or mobile phones, as these are provided directly by the IT department. To claim the stipend, submit your receipts through the Expensify portal under the 'Remote Office' category within your first 30 days of employment.",
+    "metadata": {
+      "category": "HR Policies",
+      "author": "Human Resources",
+      "last_updated": "2024-01-10",
+      "access_level": "Internal"
+    }
+  },
+  {
+    "doc_id": "NC-API-105",
+    "title": "REST API Rate Limits",
+    "content": "To ensure platform stability, the NovaCloud REST API enforces rate limiting based on your subscription tier. Basic tier users are limited to 100 requests per minute. Pro tier users can make up to 1,000 requests per minute. Enterprise customers have a soft limit of 5,000 requests per minute but can request an increase by contacting their dedicated account manager. If a limit is exceeded, the API will return an HTTP 429 Too Many Requests status code along with a 'Retry-After' header indicating when the next request can be made.",
+    "metadata": {
+      "category": "Developer Documentation",
+      "author": "Platform Engineering",
+      "last_updated": "2024-03-22",
+      "access_level": "Public"
+    }
+  },
+  {
+    "doc_id": "NC-KB-004",
+    "title": "Q3 Holiday Schedule",
+    "content": "For the third quarter of the year, NovaCloud's global offices will be closed on the following dates: July 4th (Independence Day - US Offices only), August 28th (Summer Bank Holiday - UK Offices only), and September 4th (Labor Day - US and Canada Offices). Essential support staff covering the API monitoring desk will operate on a rotating holiday schedule and will be compensated with 1.5x holiday pay. Please ensure your out-of-office autoreplies are active on these days.",
+    "metadata": {
+      "category": "Company Announcements",
+      "author": "Internal Communications",
+      "last_updated": "2024-06-01",
+      "access_level": "Internal"
+    }
+  },
+  {
+    "doc_id": "NC-PROD-201",
+    "title": "Data Retention and Deletion",
+    "content": "NovaCloud retains customer telemetry data for a default period of 30 days. Pro and Enterprise customers can extend this retention period up to 365 days in their dashboard settings. If a user deletes their account, all associated personal identifying information (PII) and telemetry data is permanently purged from our primary databases within 72 hours. Backups containing this data are rotated and overwritten every 14 days. We are fully compliant with GDPR and CCPA right-to-be-forgotten requests.",
+    "metadata": {
+      "category": "Product Architecture",
+      "author": "Data Governance",
+      "last_updated": "2023-11-05",
+      "access_level": "Public"
+    }
+  }
+]

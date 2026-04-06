@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    env:
+      DATABASE_URL: postgresql://evaluser:changeme@localhost:5432/evaldb
+      CHROMA_HOST: localhost
+      CHROMA_PORT: 8001
+      AZURE_OPENAI_ENDPOINT: "https://placeholder.openai.azure.com/"
+      AZURE_OPENAI_API_KEY: "placeholder"
+      AZURE_OPENAI_DEPLOYMENT: "gpt-4o"
+      MLFLOW_TRACKING_URI: "http://localhost:5000"
+      LLAMA_CPP_HOST_GEMMA: localhost
+      LLAMA_CPP_PORT_GEMMA: 8080
+      LLAMA_CPP_HOST_LLAMA: localhost
+      LLAMA_CPP_PORT_LLAMA: 8081
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Lint (flake8)
+        run: flake8 app/ eval/ tests/ --max-line-length=100
+
+      - name: Run tests
+        run: pytest tests/ -v

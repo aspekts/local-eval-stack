@@ -1,0 +1,11 @@
+.env
+*.pyc
+__pycache__/
+.venv/
+models/
+*.gguf
+mlruns/
+report.html
+.pytest_cache/
+*.egg-info/
+dist/
